@@ -1,0 +1,54 @@
+[
+    {
+      "question": "2+2",
+      "answer": "4"
+    },
+    {
+      "question": "Capital of France",
+      "answer": "Paris"
+    },
+    {
+      "question": "5*3",
+      "answer": "15"
+    },
+    {
+      "question": "2*0",
+      "answer": "0"
+    },
+    {
+      "question": "what is 14 - 2",
+      "answer": "12"
+    },
+    {
+      "question": "what is 12 + 2",
+      "answer": "14"
+    },
+    {
+      "question": "13+2",
+      "answer": "15"
+    },
+    {
+      "question": "what is 15 + 5",
+      "answer": "20"
+    },
+    {
+      "question": "what is 56 + 4",
+      "answer": "60"
+    },
+    {
+      "question": "13 +3",
+      "answer": "16"
+    },
+    {
+      "question": "14 +8",
+      "answer": "22"
+    },
+    {
+      "question": "15 + 0",
+      "answer": "15"
+    },
+    {
+      "question": "17 + 1",
+      "answer": "18"
+    }
+  ]
